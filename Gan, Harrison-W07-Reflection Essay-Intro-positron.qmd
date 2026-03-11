@@ -1,0 +1,46 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Harrison Gan"
+date: '`r format(Sys.time())`'
+format: 
+     html: 
+       toc: true
+       toc-depth: 4
+       number-sections: true
+       code-link: true
+       embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+::: callout-note
+This report gives an **overview** on my experiences learning **Positron** and its **Ai tools**
+:::
+
+# 1) Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+Based on what I learned from Steps 1 & 3, I learned that Positron offers both a modern and flexible way of doing things in comparison to Rstudio. Not only does the interface feel more modern and professional, nut it is also more customizable and easier to navigate. One thing that I like about Positron over Quarto is of how it has Ai tools to help assist with coding and formating. I think that Positron just offers the tools to complete assignments faster and easier than Rstudio. More specifically, the extenstions availible allow for a more personally optimizied workspace layout, which can improve workflow for each person. Overall, I can see myself using Positron more often than Rstudio because it combines a lot of powerful tools in one application.
+
+# 2) Demonstrating How I Can Use Ai
+
+## 2.1) Describe the various ways you can use AI inside Positron. Some are free while others are not.
+
+Several ways I can use the GitHub Copilot Ai feature is to code efficently. More specifically, it can help with typing codes in quicker times, assisting ind debugging codes, learning new codes, and much more. Although some tools may be free, the power of Ai tools goes further beyond if you are paying for the paid subscription. These tools will be more helpful for beginners and provide much more guidance and suggestions when it comes to learning and understanding new coding techniques and formulas. Positron's Ai tools also makes it easy to code not just simple projects, but even for advance projects involving Python, data science, and web development.
+
+## 2.2) Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?
+
+Ai tools that I have installed so far is GitHub Copilot, which is directly integrated easily to Positron. So far it has benefited me with recent coding assignments, such as when I am trying to format data in table graphics. I also find that this tool can especially be helpful when writing repetitive codes and learning new coding techniques. Another useful features about Copilot is of how it can save time beginning a new project by suggesting what you can do.
+
+## 2.3) Using GitHub Copilot
+
+### 2.3.1) Proof of Acceptence
+
+![](images/paste-2.png)
+
+### 2.3.2) GitHub Copilots Usefulness
+
+I applied for the GitHub Copilot Education program. The education program provides a wide variety of tools for students, such as I. After experimenting with it, I found it to be extremely helpful when it comes to coding. The Ai suggestions try to predict what your next choice of codes/words will be, which with a simple tap of a button, all the codes that I want to type are layed out immedietly. This can be especially be helpful when working with codes that I am learning. However, since Ai can make mistakes, I still believe it is important to review the codes. Overall, I think that GitHub Copilot is a powerful tool that I will definitely be using to assist me with future coding endevours. 
+
+# 3) Publishing on GitHub Pages
+
